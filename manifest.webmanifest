@@ -1,0 +1,24 @@
+{
+  "name": "Larder",
+  "short_name": "Larder",
+  "description": "A calm recipe reader and kitchen notebook.",
+  "start_url": "./Larder.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F7F4EC",
+  "theme_color": "#F7F4EC",
+  "icons": [
+    {
+      "src": "./larder-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./larder-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
